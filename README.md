@@ -45,8 +45,3 @@ Then open `http://localhost:8000`.
 - [day 29 inertia react full stack integration](day-29-inertia-react-full-stack-integration.html)
 - [day 30 deployment reliability final capstone](day-30-deployment-reliability-final-capstone.html)
 
-## Downloads
-
-- [GO-Tutorials-V2-Masterclass.zip](GO-Tutorials-V2-Masterclass.zip)
-- [GO-Tutorials-V2-Source.zip](GO-Tutorials-V2-Source.zip)
-- [GO-Wallet-Training-Capstone.zip](GO-Wallet-Training-Capstone.zip)
